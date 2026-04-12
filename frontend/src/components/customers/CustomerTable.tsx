@@ -115,25 +115,9 @@ const CustomerTable: React.FC<CustomerTableProps> = ({ mode, onShowDetail }) => 
         <div>
           <h1 className="text-2xl font-bold text-gray-800">{getTitle()}</h1>
           <p className="text-gray-500 text-sm mt-1">
-            {mode === 'all' ? 'Semua Data Pelanggan' : (mode === 'new' ? 'Periode Tahun 2025' : 'Periode Tahun 2024 ke 2025')}
+            {mode === 'all' ? 'Semua Data Pelanggan (Data Gabungan & Terbaru 2025)' : (mode === 'new' ? 'Periode Tahun 2025' : 'Periode Tahun 2024 ke 2025')}
           </p>
         </div>
-        {mode === 'all' && (
-          <div className="flex bg-gray-100 p-1 rounded-lg">
-            <button
-              onClick={() => setSelectedYear(2024)}
-              className={`px-3 py-1 text-xs font-bold rounded-md transition-all ${selectedYear === 2024 ? 'bg-white shadow text-blue-600' : 'text-gray-500 hover:text-gray-800'}`}
-            >
-              2024
-            </button>
-            <button
-              onClick={() => setSelectedYear(2025)}
-              className={`px-3 py-1 text-xs font-bold rounded-md transition-all ${selectedYear === 2025 ? 'bg-white shadow text-blue-600' : 'text-gray-500 hover:text-gray-800'}`}
-            >
-              2025
-            </button>
-          </div>
-        )}
       </div>
 
       <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
