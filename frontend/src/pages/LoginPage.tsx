@@ -32,7 +32,7 @@ const LoginPage = ({ onLoginSuccess }: LoginPageProps) => {
     setError('');
 
     if (!formData.username.trim()) {
-      setError('Masukkan username atau email.');
+      setError('Masukkan username.');
       return;
     }
     if (!formData.password) {
@@ -70,14 +70,13 @@ const LoginPage = ({ onLoginSuccess }: LoginPageProps) => {
       <div className="w-full max-w-md bg-white rounded-xl shadow-sm border border-gray-100 p-8">
         <div className="mb-6">
           <h2 className="text-lg font-bold text-gray-800">Masuk ke Dasbor</h2>
-          <p className="text-gray-500 text-sm mt-1">Gunakan akun admin atau pimpinan Anda.</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           
           {/* Username Input */}
           <div className="space-y-1">
-            <label className="block text-xs text-gray-600 font-semibold mb-1">USERNAME / EMAIL</label>
+            <label className="block text-xs text-gray-600 font-semibold mb-1">USERNAME</label>
             <div className="relative">
               <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
                 <User size={18} />
